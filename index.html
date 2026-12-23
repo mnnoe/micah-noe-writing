@@ -122,6 +122,7 @@
   .poem .hebrew-month { font-family: var(--font-meta); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
   .poem h3 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 0; }
   .poem .meta { justify-content: center; }
+  .poem + .poem { border-top: 0; }
 
   /* Tallit stripes under the masthead */
   .tallit {
@@ -173,8 +174,8 @@
       <li>English · Español</li>
     </ul>
     <div class="contact">
-      <span class="contact-item"><span class="label">Contact</span><span class="email">info@micahnoe.com</span></span>
-      <span class="contact-item"><span class="label">Substack</span><span class="substack">substack.com/@micahnoe</span></span>
+      <span class="contact-item"><span class="label">Contact</span><a class="email" href="contact.html">Contact here</a><span id="sent" role="status" hidden>Message sent.</span></span>
+      <span class="contact-item"><span class="label">Substack</span><a class="substack" href="https://substack.com/@micahnoe">substack.com/@micahnoe</a></span>
     </div>
   </div>
 </header>
@@ -288,6 +289,10 @@
     <section id="poetry" aria-labelledby="h-poetry">
       <div class="section-head"><h2 id="h-poetry">Poetry</h2></div>
       <article class="poem">
+        <h3><a class="title-link" href="https://ritualwell.org/ritual/the-shape-of-time/">The Shape of Time</a></h3>
+        <div class="meta"><span>Ritualwell</span><span>December 2026</span></div>
+      </article>
+      <article class="poem">
         <svg class="shofar" viewBox="0 0 200 160" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
           <path d="M28 128 C 46 72, 104 44, 166 30 L 174 40 C 118 60, 76 92, 62 140 Q 44 150, 28 128 Z"/>
           <path d="M48 118 C 52 112, 58 108, 66 106"/>
@@ -314,4 +319,5 @@
   <span>© 2026 Micah Noe</span>
 </div></footer>
 
+<script>if(new URLSearchParams(location.search).has("sent"))document.getElementById("sent").hidden=false;</script>
 </body></html>

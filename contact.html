@@ -1,0 +1,181 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Contact · Micah Noe</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  /* Layout: a tall masthead band, then a lead story, a dense index of reviews, international coverage, a four-part series and a set-apart poem, like a magazine contributor page. */
+  :root {
+    --paper: #f5f4f7;
+    --ink: #1c1a24;
+    --ink-soft: #5c5768;
+    --rule: #dad6e1;
+    --accent: #0d7472;
+    --tint: #e3efee;
+    --band: #1c1a24;
+    --band-ink: #f5f4f7;
+    --band-soft: #b9b4c4;
+    --placeholder-bg: #fbf0cf;
+    --placeholder-fg: #6b5410;
+    --font-display: "Newsreader", Georgia, "Times New Roman", serif;
+    --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-meta: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #121117; --ink: #ebe9f0; --ink-soft: #a29db0; --rule: #2c2935;
+      --accent: #5fc4bf; --tint: #18292a; --band: #1d1b25; --band-ink: #ebe9f0; --band-soft: #a29db0;
+      --placeholder-bg: #3a3112; --placeholder-fg: #f0d98a;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #121117; --ink: #ebe9f0; --ink-soft: #a29db0; --rule: #2c2935;
+    --accent: #5fc4bf; --tint: #18292a; --band: #1d1b25; --band-ink: #ebe9f0; --band-soft: #a29db0;
+    --placeholder-bg: #3a3112; --placeholder-fg: #f0d98a;
+    color-scheme: dark;
+  }
+
+  body { background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 1rem; line-height: 1.6; }
+  a { color: inherit; }
+  .wrap {
+    max-width: 66rem; margin-inline: auto;
+    padding-left: max(20px, env(safe-area-inset-left, 0px));
+    padding-right: max(20px, env(safe-area-inset-right, 0px));
+  }
+
+  /* Masthead */
+  .masthead { background: var(--band); color: var(--band-ink); position: relative; overflow: hidden; }
+  .masthead .wrap { padding-block: clamp(3rem, 8vw, 5.5rem) clamp(2.5rem, 6vw, 4rem); position: relative; }
+  .diamond {
+    position: absolute; right: max(20px, env(safe-area-inset-right, 0px)); top: 50%;
+    width: clamp(9rem, 26vw, 17rem); height: auto; transform: translateY(-50%);
+    opacity: .16; pointer-events: none;
+  }
+  .eyebrow {
+    font-family: var(--font-meta); font-size: .74rem; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--band-soft); margin: 0 0 1.1rem;
+  }
+  .masthead h1 {
+    font-family: var(--font-display); font-weight: 400; font-style: italic;
+    font-size: clamp(3.4rem, 11vw, 7rem); line-height: .92; letter-spacing: -.02em;
+    margin: 0 0 1.75rem;
+  }
+  .bio {
+    font-family: var(--font-display); font-size: clamp(1.15rem, 2.2vw, 1.4rem); line-height: 1.5;
+    max-width: 40rem; margin: 0 0 1.75rem; color: var(--band-ink);
+  }
+  .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+  .chips li {
+    font-family: var(--font-meta); font-size: .74rem; letter-spacing: .03em;
+    border: 1px solid color-mix(in srgb, var(--band-soft) 55%, transparent); color: var(--band-soft);
+    border-radius: 999px; padding: .2rem .75rem;
+  }
+  .contact { margin-top: 1.5rem; font-size: .9rem; display: flex; gap: .4rem 1.5rem; align-items: baseline; flex-wrap: wrap; }
+  .contact-item { display: flex; gap: .75rem; align-items: baseline; }
+  .contact .label { font-family: var(--font-meta); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--band-soft); }
+  .fill { background: var(--placeholder-bg); color: var(--placeholder-fg); border-radius: 3px; padding: .05em .4em; font-size: .92em; font-family: var(--font-body); font-style: normal; }
+
+  /* Sections */
+  main .wrap { padding-block: 3.5rem 5rem; display: grid; gap: 4rem; }
+  .section-head { display: flex; align-items: baseline; gap: 1rem; margin: 0 0 1.5rem; }
+  .section-head h2 {
+    font-family: var(--font-display); font-weight: 500; font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+    line-height: 1.1; margin: 0; letter-spacing: -.01em; text-wrap: balance;
+  }
+  .section-head::after { content: ""; flex: 1; border-top: 1px solid var(--rule); transform: translateY(-.35em); }
+  .kicker { font-family: var(--font-meta); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .meta { display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-family: var(--font-meta); font-size: .74rem; color: var(--ink-soft); }
+  .tag { border: 1px solid var(--rule); border-radius: 999px; padding: 0 .55rem; color: var(--ink); }
+  .status { color: var(--accent); }
+
+  .title-link { text-decoration: none; background-image: linear-gradient(var(--accent), var(--accent)); background-size: 0 1.5px; background-position: 0 100%; background-repeat: no-repeat; transition: background-size .3s ease, color .2s ease; }
+  .title-link:hover, .title-link:focus-visible { background-size: 100% 1.5px; color: var(--accent); }
+  .title-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  /* Lead story */
+  .lead {
+    background: var(--tint); border-radius: 6px;
+    padding: clamp(1.5rem, 4vw, 2.75rem);
+    display: grid; gap: 1rem; margin-bottom: 1.25rem;
+  }
+  .lead h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.8rem, 4.5vw, 2.8rem); line-height: 1.1; margin: 0; letter-spacing: -.01em; text-wrap: balance; }
+
+  /* Review index */
+  .index { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 0 2.5rem; }
+  .index li { padding: 1.1rem 0; border-top: 1px solid var(--rule); display: grid; gap: .45rem; min-width: 0; }
+  .index h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; line-height: 1.25; margin: 0; text-wrap: balance; }
+
+  /* Series */
+  .series { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1.25rem; }
+  .part { border: 1px solid var(--rule); border-radius: 6px; padding: 1.5rem; display: grid; gap: .75rem; align-content: start; min-width: 0; }
+  .part-num { font-family: var(--font-display); font-style: italic; font-size: 2.6rem; line-height: 1; color: var(--accent); }
+  .part h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.35rem; line-height: 1.2; margin: 0; text-wrap: balance; }
+  .series-note { margin: 0 0 1.25rem; color: var(--ink-soft); font-size: .95rem; }
+
+  /* International */
+  .globe { width: 2.2rem; height: auto; color: var(--accent); flex: none; align-self: center; }
+
+  /* Poem */
+  .poem { text-align: center; padding: clamp(2rem, 5vw, 3rem) 1rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); display: grid; gap: .9rem; justify-items: center; }
+  .poem .hebrew-month { font-family: var(--font-meta); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  .poem h3 { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 0; }
+  .poem .meta { justify-content: center; }
+  .poem + .poem { border-top: 0; }
+
+  /* Tallit stripes under the masthead */
+  .tallit {
+    height: 22px;
+    background:
+      linear-gradient(to bottom,
+        transparent 0 5px,
+        var(--accent) 5px 7px,
+        transparent 7px 10px,
+        var(--accent) 10px 15px,
+        transparent 15px 18px,
+        var(--accent) 18px 20px,
+        transparent 20px);
+    opacity: .85;
+  }
+  .shofar { width: clamp(5.5rem, 14vw, 7.5rem); height: auto; color: var(--accent); }
+
+  .pomegranate { width: 2.6rem; height: auto; color: var(--accent); flex: none; }
+  .section-head .pomegranate { width: 2.2rem; align-self: center; }
+  footer .wrap { display: flex; align-items: center; gap: .75rem; }
+
+  footer .wrap { padding-block: 0 3rem; font-family: var(--font-meta); font-size: .72rem; color: var(--ink-soft); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .masthead h1, .bio, .chips { animation: rise .7s ease-out both; }
+    .bio { animation-delay: .08s; }
+    .chips { animation-delay: .16s; }
+    @keyframes rise { from { transform: translateY(8px); } to { transform: none; } }
+  }
+  @media (prefers-reduced-motion: reduce) { .title-link { transition: none; } }
+  .form-wrap { max-width: 34rem; margin-inline: auto; padding: 3rem 20px 4rem; }
+  .form-wrap h1 { font-family: var(--font-display); font-weight: 400; font-style: italic; font-size: clamp(2.6rem, 9vw, 4rem); line-height: 1; margin: 0 0 1.75rem; }
+  form { display: grid; gap: 1rem; }
+  label { display: grid; gap: .35rem; font-family: var(--font-meta); font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
+  input, textarea { box-sizing: border-box; width: 100%; font: 1rem var(--font-body); color: var(--ink); background: var(--paper); border: 1px solid var(--ink-soft); border-radius: 4px; padding: .65rem .75rem; }
+  textarea { min-height: 10rem; resize: vertical; }
+  button { justify-self: start; font: 500 1rem var(--font-body); background: var(--accent); color: var(--paper); border: 0; border-radius: 4px; padding: .7rem 1.5rem; cursor: pointer; }
+  :is(input, textarea, button, a):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+
+<div class="tallit" aria-hidden="true"></div>
+<main class="form-wrap">
+  <p><a href="index.html">&larr; Micah Noe</a></p>
+  <h1>Contact</h1>
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="6a8e305a-d8d7-4404-825e-62c33e132cc8">
+    <input type="hidden" name="subject" value="New message from micahnoe.com">
+    <input type="hidden" name="redirect" value="https://micahnoe.com/?sent=1">
+    <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
+    <label>Name<input type="text" name="name" autocomplete="name" required></label>
+    <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    <label>Message<textarea name="message" required></textarea></label>
+    <button type="submit">Send</button>
+  </form>
+</main>
+</body></html>
